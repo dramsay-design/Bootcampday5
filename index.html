@@ -41,7 +41,7 @@ body:before{
   pointer-events:none;
 }
 @keyframes bgMove{to{background-position:130px 90px}}
-.screen{display:none;height:100vh;width:100vw;padding:20px;position:relative;z-index:1}
+.screen{display:none;height:96vh;width:100vw;padding:20px;position:relative;z-index:1}
 .active{display:flex}
 #start{align-items:center;justify-content:center}
 .startCard{
@@ -82,7 +82,7 @@ input{
 }
 .btn{
   border:0;border-radius:12px;padding:13px 20px;margin:5px;
-  font-size:18px;font-weight:700;cursor:pointer;
+  font-size:15px;font-weight:700;cursor:pointer;
   background:linear-gradient(#6f963f,#587f2c);color:white;
   box-shadow:0 5px 0 #354c1b;
 }
@@ -91,7 +91,7 @@ input{
 .btn.light{background:linear-gradient(#f8cf91,#f47b00);color:var(--dark);box-shadow:0 5px 0 #ad5600}
 #game{flex-direction:column;padding:14px 16px 72px}
 .topbar{
-  height:112px;display:grid;grid-template-columns:1.1fr .8fr 320px;gap:18px;align-items:center;
+  height:88px;display:grid;grid-template-columns:1.1fr .8fr 320px;gap:18px;align-items:center;
   color:#fff2dd;padding:0 6px;
 }
 .brand{display:flex;align-items:center;gap:18px}
@@ -102,7 +102,7 @@ input{
 }
 .brand h1{font-size:40px;margin:0 0 4px}
 .brand p{font-size:22px;margin:0;color:#ffe7b4;font-style:italic}
-.topQuote{font-size:20px;line-height:1.35;font-style:italic;text-align:center}
+.topQuote{font-size:20px;line-height:1.25;font-style:italic;text-align:center}
 .progressCard{
   background:#fff8ec;border-radius:16px;padding:12px 18px;text-align:center;
   box-shadow:0 8px 20px rgba(0,0,0,.25);color:var(--dark);font-size:17px;
@@ -136,8 +136,8 @@ input{
   overflow:auto;
   height:100%;
   font-family:Arial, Helvetica, sans-serif;
-  font-size:16.5px;
-  line-height:1.35;
+  font-size:15px;
+  line-height:1.25;
 }
 .textBlock{
   background:#fffefa;
@@ -162,13 +162,13 @@ input{
 .poemText{
   white-space:pre-wrap;
   font-family:"Times New Roman", Georgia, serif;
-  font-size:18px;
+  font-size:15px;
   line-height:1.45;
   padding-left:22px;
   border-left:3px solid rgba(111,150,63,.35);
 }
 .proseText{white-space:pre-wrap}
-.questionPane{padding:20px;display:flex;flex-direction:column;overflow:auto}
+.questionPane{padding:14px;display:flex;flex-direction:column;overflow:auto}
 .choose{font-size:20px;font-weight:700;margin:0 0 14px}
 .leafDots{margin-bottom:28px;display:flex;flex-wrap:wrap;gap:6px}
 .leaf{
@@ -183,9 +183,9 @@ input{
 .questionCard{
   position:relative;
   background:rgba(255,255,255,.88);
-  border-radius:22px;padding:34px 38px;
+  border-radius:22px;padding:24px 28px;
   box-shadow:0 8px 25px rgba(75,43,20,.16);
-  min-height:520px;
+  min-height:360px;
   overflow:hidden;
 }
 .questionCard:after{
@@ -197,12 +197,12 @@ input{
 }
 #qnum{font-size:0;margin:0}
 #type{display:none}
-#qtext{font-size:18px;line-height:1.45;margin:6px 0 24px}
+#qtext{font-size:16px;line-height:1.25;margin:4px 0 18px}
 .option{
   display:flex;align-items:center;gap:18px;width:100%;
-  text-align:left;margin:16px 0;padding:16px 18px;
+  text-align:left;margin:8px 0;padding:9px 12px;
   border:2px solid #d4b78c;border-radius:14px;
-  background:white;font-size:17px;cursor:pointer;
+  background:white;font-size:14px;cursor:pointer;
   transition:.18s;position:relative;z-index:1;
 }
 .option:hover,.option.selected{background:#f7fcef;border-color:var(--green);transform:translateX(4px)}
@@ -219,7 +219,7 @@ input{
   background:rgba(59,36,23,.88);z-index:10;
 }
 .goto{color:white;text-align:center;font-weight:bold}
-select{font-size:18px;padding:10px 28px;border-radius:10px;border:0}
+select{font-size:15px;padding:10px 28px;border-radius:10px;border:0}
 .tile{background:#fff4dd;border:2px solid #d1ad7b;border-radius:13px;padding:12px;margin:8px;cursor:grab;font-size:16px}
 .drop{min-height:56px;background:#f8f1e6;border:2px dashed var(--green);border-radius:12px;padding:10px;margin-top:6px}
 .drag{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -230,7 +230,7 @@ select{font-size:18px;padding:10px 28px;border-radius:10px;border:0}
 .resultCard{width:min(900px,92vw);margin:auto;background:#fff8ec;border-radius:25px;padding:30px;box-shadow:var(--shadow)}
 @media(max-width:950px){
   body{overflow:auto}
-  .screen{height:auto;min-height:100vh}
+  .screen{height:auto;min-height:96vh}
   .startCard,.examWrap,.topbar{grid-template-columns:1fr}
   .topbar{height:auto}
   #game{padding-bottom:92px}
